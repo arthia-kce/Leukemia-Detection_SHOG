@@ -1,0 +1,30 @@
+{
+ "resnet50": {
+  "ms_per_image": 6.5570282600674545,
+  "params": 23516228
+ },
+ "vgg16": {
+  "ms_per_image": 20.801502659669495,
+  "params": 134276932
+ },
+ "densenet121": {
+  "ms_per_image": 15.82251459978579,
+  "params": 6957956
+ },
+ "efficientnet_b0": {
+  "ms_per_image": 8.186648860064452,
+  "params": 4012672
+ },
+ "mobilenetv3": {
+  "ms_per_image": 6.450294659734936,
+  "params": 4207156
+ },
+ "vit_small": {
+  "ms_per_image": 6.43866367994633,
+  "params": 21667204
+ },
+ "swin_tiny": {
+  "ms_per_image": 11.192663719921256,
+  "params": 27522430
+ }
+}
