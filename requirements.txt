@@ -1,0 +1,13 @@
+torch>=2.1
+torchvision
+timm>=1.0
+scikit-learn>=1.3
+scikit-image>=0.22
+opencv-python-headless
+numpy
+pandas
+scipy
+matplotlib
+statsmodels
+joblib
+pillow
