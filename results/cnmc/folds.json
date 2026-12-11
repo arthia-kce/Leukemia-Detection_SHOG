@@ -1,0 +1,27 @@
+[
+ {
+  "fold": 0,
+  "n_train": 10384,
+  "n_test": 2144
+ },
+ {
+  "fold": 1,
+  "n_train": 9324,
+  "n_test": 3204
+ },
+ {
+  "fold": 2,
+  "n_train": 9604,
+  "n_test": 2924
+ },
+ {
+  "fold": 3,
+  "n_train": 10818,
+  "n_test": 1710
+ },
+ {
+  "fold": 4,
+  "n_train": 9982,
+  "n_test": 2546
+ }
+]
