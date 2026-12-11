@@ -1,0 +1,16 @@
+{
+ "accuracy": 1.0,
+ "balanced_accuracy": 1.0,
+ "mcc": 1.0,
+ "kappa": 1.0,
+ "precision": 1.0,
+ "sensitivity": 1.0,
+ "specificity": 1.0,
+ "f1": 1.0,
+ "f1_weighted": 1.0,
+ "auc": 1.0,
+ "n_selected": 545,
+ "fusion_dim": 801,
+ "kernel": "linear",
+ "beta": 0.02088128234508546
+}
