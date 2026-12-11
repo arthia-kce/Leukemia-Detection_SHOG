@@ -1,0 +1,5 @@
+{
+ "ms_per_image_mean": 314.4426320799539,
+ "ms_per_image_std": 11.370763973782525,
+ "device": "cuda"
+}
